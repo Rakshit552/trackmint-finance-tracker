@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Budget Manager</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <div class="sidebar">
+        <h2>TrackMint</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+        <a href="income.html">Add Income</a>
+        <a href="expense.html">Add Expense</a>
+        <a href="income-history.html">Income History</a>
+        <a href="expense-history.html">Expense History</a>
+        <a href="budget.html">Budget Manager</a>
+        <button onclick="logout()" class="logout-btn">Logout</button>
+    </div>
+
+    <div class="content">
+
+        <div class="card">
+
+            <h1>Set Monthly Budget</h1>
+
+             <!-- ADD HERE -->
+        <p id="currentBudgetDisplay"></p>
+
+            <input 
+                type="number"
+                id="budgetInput"
+                placeholder="Enter monthly budget">
+
+            <button onclick="setBudget()">
+                Save Budget
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

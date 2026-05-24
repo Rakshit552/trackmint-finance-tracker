@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Income</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>TrackMint</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="income.html">Add Income</a>
+
+        <a href="expense.html">Add Expense</a>
+
+        <a href="income-history.html">Income History</a>
+
+        <a href="expense-history.html">Expense History</a>
+
+        <a href="budget.html">
+    Budget Manager
+</a>
+
+        <button onclick="logout()" class="logout-btn">Logout</button>
+
+    </div>
+    
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- YOUR PAGE CONTENT HERE -->
+
+        <div class="card">
+
+    <h1>Add Income</h1>
+
+    <input type="number" id="incomeAmount" placeholder="Amount">
+
+    <input type="text" id="source" placeholder="Source">
+
+    <input type="text" id="incomeDescription" placeholder="Description">
+
+    <button onclick="addIncome()">Add Income</button>
+
+    
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

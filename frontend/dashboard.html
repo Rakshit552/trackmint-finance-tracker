@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackMint Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>TrackMint</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="income.html">Add Income</a>
+
+        <a href="expense.html">Add Expense</a>
+
+        <a href="income-history.html">Income History</a>
+
+        <a href="expense-history.html">Expense History</a>
+
+        <a href="budget.html">
+    Budget Manager
+</a>
+
+        <button onclick="logout()" class="logout-btn">Logout</button>
+
+    </div>
+    
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <div class="dashboard">
+
+            <h1>Financial Dashboard</h1>
+
+            <div class="cards">
+
+                <div class="box">
+                    <h2>Total Income</h2>
+                    <p id="totalIncome">₹0</p>
+                </div>
+
+                <div class="box">
+                    <h2>Total Expense</h2>
+                    <p id="totalExpense">₹0</p>
+                </div>
+
+                <div class="box">
+                    <h2>Balance</h2>
+                    <p id="balance">₹0</p>
+                </div>
+
+                 <!-- Monthly Budget -->
+    <div class="box">
+        <h2>Monthly Budget</h2>
+        <p id="budgetAmount">₹0</p>
+    </div>
+
+    <!-- Remaining Budget -->
+    <div class="box">
+        <h2>Remaining Budget</h2>
+        <p id="remainingBudget">₹0</p>
+    </div>
+
+       
+
+            </div>
+
+            <div class="chart-row">
+
+    <div class="box chart-box">
+        <h2>Financial Overview</h2>
+        <canvas id="financeChart"></canvas>
+    </div>
+
+    <div class="box chart-box">
+        <h2>Expense Categories</h2>
+        <canvas id="categoryChart"></canvas>
+    </div>
+
+</div>
+</div>
+            
+
+    
+
+</div>
+            
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+<script>
+// check if logged in
+if(localStorage.getItem("loggedIn") !== "true"){
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

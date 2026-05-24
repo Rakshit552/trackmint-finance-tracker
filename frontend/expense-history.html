@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense History</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="main">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <h2>TrackMint</h2>
+
+        <a href="dashboard.html">Dashboard</a>
+
+        <a href="income.html">Add Income</a>
+
+        <a href="expense.html">Add Expense</a>
+
+        <a href="income-history.html">Income History</a>
+
+        <a href="expense-history.html">Expense History</a>
+
+        <a href="budget.html">
+    Budget Manager
+</a>
+
+        <button onclick="logout()" class="logout-btn">Logout</button>
+
+    </div>
+
+
+    
+    
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- YOUR PAGE CONTENT HERE -->
+
+        <h1>Expense History</h1>
+        <div class="search-actions">
+    <input type="text" id="searchCategory" placeholder="Search Category">
+
+    <button onclick="searchExpense()">
+        Search
+    </button>
+
+    <button onclick="loadExpenseHistory()" class="reset-btn">
+        Reset
+    </button>
+</div>
+
+<table border="1" width="100%" cellpadding="10">
+
+    <thead>
+
+        <tr>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Action</th>
+        </tr>
+
+    </thead>
+
+    <tbody id="expenseTable">
+
+    </tbody>
+
+</table>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
